@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #f2f2f2;
+    --secondary-color: #ff9900;
+    --text-color: #000000;
+    --secondary-text-color: #232f3e;
+    --ui-color: #146eb4;
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+.product_tile {
+    background-color: var(--secondary-color);
+}
