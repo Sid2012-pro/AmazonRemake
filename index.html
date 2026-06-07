@@ -10,34 +10,51 @@
 
 <body>
     <div class="grid">
-        <div class="product_tile">
+        <div class="product_tile" data-id="ram_1">
             <img src="RAM.png" class="product_img">
             <p>0.5 MB RAM</p>
             <p>60,000$</p>
-            <button onclick="addToCart('ram_1')">Add To Cart</button>
+            <div class="button_container">
+                <button class="add_to_cart_btn" onclick="addToCart('ram_1')">Add To Cart</button>
+            </div>
         </div>
-        <div class="product_tile">
-            <img src="RAM.png">
+        <div class="product_tile" data-id="ram_2">
+            <img src="RAM.png" class="product_img">
             <p>0.5 MB RAM</p>
             <p>60,000$</p>
-            <button onclick="addToCart('ram_2')">Add To Cart</button>
+            <div class="button_container">
+                <button class="add_to_cart_btn" onclick="addToCart('ram_2')">Add To Cart</button>
+            </div>
         </div>
-        <div class="product_tile">
-            <img src="RAM.png">
+        <div class="product_tile" data-id="ram_3">
+            <img src="RAM.png" class="product_img">
             <p>0.5 MB RAM</p>
             <p>60,000$</p>
-            <button onclick="addToCart('ram_3')">Add to Cart</button>
+            <div class="button_container">
+                <button class="add_to_cart_btn" onclick="addToCart('ram_3')">Add To Cart</button>
+            </div>
         </div>
     </div>
+
     <div class="navbar">
         <div class="logo">
             <img src="logo.png" class="logo_img">
             <span>AMAZON</span>
         </div>
-        <div class="cart">
+        <div class="cart" onclick="toggleSidebar()">
             <img id="cart_image" src="cart0.png">
         </div>
     </div>
+
+    <div id="cart_sidebar" class="sidebar">
+        <div class="sidebar_header">
+            <h2>YOUR CART</h2>
+            <button class="close_btn" onclick="toggleSidebar()">X</button>
+        </div>
+        <div id="sidebar_items" class="sidebar_items"></div>
+    </div>
+    <div id="sidebar_overlay" class="sidebar_overlay" onclick="toggleSidebar()"></div>
+
     <script src="app.js"></script>
 </body>
 
