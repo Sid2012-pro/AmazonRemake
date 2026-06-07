@@ -1,27 +1,50 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    --primary-color: #f2f2f2;
-    --secondary-color: #ff9900;
+    --primary-color: #ffffff;
+    --secondary-color: #7f7fc5;
     --text-color: #000000;
     --secondary-text-color: #232f3e;
-    --ui-color: #146eb4;
+    --ui-color: #07070f;
 }
 
 * {
     font-family: 'Inter', sans-serif;
+    image-rendering: pixelated;
 }
 
 .product_tile {
-    background-color: var(--secondary-color);
-    width: min-content;
+    background-color: var(--primary-color);
+    align-items: center;
+    padding: 20px;
+    width: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.product_tile img {
+    display: block;
 }
 
 .grid {
+    background-color: var(--secondary-color);
+    display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: max-content;
     padding-top: 50px;
     padding-bottom: 50px;
     padding-left: 100px;
     padding-right: 100px;
+    gap: 30px;
+}
+
+body {
+    background-color: var(--ui-color);
+}
+
+.cart {
+    position: fixed;
+    top: 20px;
+    right: 20px;
 }

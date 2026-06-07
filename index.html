@@ -5,18 +5,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amazon</title>
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <div class="grid">
         <div class="product_tile">
+            <img src="RAM.png" class="product_img">
             <p>0.5 MB RAM</p>
             <p>60,000$</p>
+            <button onclick="addToCart('ram_1')">Add To Cart</button>
+        </div>
+        <div class="product_tile">
             <img src="RAM.png">
+            <p>0.5 MB RAM</p>
+            <p>60,000$</p>
+            <button onclick="addToCart('ram_2')">Add To Cart</button>
+        </div>
+        <div class="product_tile">
+            <img src="RAM.png">
+            <p>0.5 MB RAM</p>
+            <p>60,000$</p>
+            <button onclick="addToCart('ram_3')">Add to Cart</button>
         </div>
     </div>
+    <div class="cart">
+        <img id="cart_image" src="cart0.png">
+    </div>
+    <script src="app.js"></script>
 </body>
 
 </html>
