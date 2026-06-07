@@ -14,4 +14,14 @@
 
 .product_tile {
     background-color: var(--secondary-color);
+    width: min-content;
+}
+
+.grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: max-content;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
 }
