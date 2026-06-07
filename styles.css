@@ -1,17 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
-
-:root {
-    --primary-color: #ffffff;
-    --secondary-color: #7f7fc5;
-    --text-color: #000000;
-    --secondary-text-color: #232f3e;
-    --ui-color: #07070f;
-}
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
 * {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Press Start 2P', monospace;
     image-rendering: pixelated;
 }
+
+:root {
+    --primary-color: #f4f1de;
+    --secondary-color: #6f6fb5;
+    --text-color: #181818;
+    --ui-color: #05050a;
+    --accent-color: #ffcf33;
+}
+
+
 
 .product_tile {
     background-color: var(--primary-color);
@@ -21,6 +23,12 @@
     text-align: center;
     display: flex;
     flex-direction: column;
+    border: 4px solid #000000;
+    box-shadow: 8px 8px 0 #000000;
+}
+
+.product_tile:nth-child(2) {
+    transform: translateY(12px);
 }
 
 .product_tile img {
@@ -32,19 +40,67 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: max-content;
-    padding-top: 50px;
+    padding-top: 100px;
     padding-bottom: 50px;
     padding-left: 100px;
     padding-right: 100px;
-    gap: 30px;
+    gap: 48px;
+    border-top: 6px solid #000000;
+    border-bottom: 6px solid #000000;
 }
 
 body {
     background-color: var(--ui-color);
 }
 
-.cart {
+button {
+    background: #ffcf33;
+    border: 3px solid #000;
+    padding: 12px 20px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 #000;
+}
+
+button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #000;
+}
+
+button:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.navbar {
     position: fixed;
-    top: 20px;
-    right: 20px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: var(--primary-color);
+    border-bottom: 4px solid #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo_img {
+    height: 32px;
+    image-rendering: pixelated;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    transform: scale(2);
+    image-rendering: pixelated;
 }
